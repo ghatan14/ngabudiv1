@@ -5,7 +5,8 @@ type: software
 version: "1.0.0"
 date-released: "2026-11-29"
 license: AGPL-3.0-only
-repository-code: "[[GITHUB_URL]]"
+repository-code: "https://github.com/ghatan14/ngabudiv1"
+doi: "10.5281/zenodo.24653660"
 authors:
   - family-names: "Aradea"
     affiliation: "Department of Informatics, Faculty of Engineering, University of Siliwangi, Indonesia"
