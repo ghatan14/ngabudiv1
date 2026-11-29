@@ -48,7 +48,7 @@ The split is deterministic. The files in `splits/` list its result: 5,985 traini
 
 ## Checkpoints
 
-Download `ngabudi_checkpoints.zip` from Zenodo ([[ZENODO_DOI]]), extract it in the repository root, and verify the files:
+Download `ngabudi_checkpoints.zip` from Zenodo (10.5281/zenodo.24653660), extract it in the repository root, and verify the files:
 
 ```bash
 unzip ngabudi_checkpoints.zip
