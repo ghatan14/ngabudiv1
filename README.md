@@ -43,6 +43,7 @@ Aradea<sup>1</sup> · Rianto<sup>1</sup> · Zeni Muhamad Noer<sup>2</sup> · Gha
 - 💾 **All checkpoints** on [Zenodo](https://doi.org/10.5281/zenodo.24653660), with SHA-256 checksums.
 - 🔍 **A pseudo-label audit** against withheld KITTI labels.
 
+## 🧭 How it works
 - **Fast path (deployed).** The student runs on every raw frame. Its detections are the output of the system, and they also vote on pseudo-labels.
 - **Slow path (pseudo-labels).** Frames with out-of-range brightness or contrast are photometrically restored (adaptive gamma, CLAHE, bilateral filtering). YOLO-World and the frozen source detector (the *anchor*) propose boxes on the restored frame. Fusion keeps confident boxes as positives, requiring two agreeing sources for pedestrians, sitting persons, and cyclists. Uncertain and student-only boxes go to an ignore set that is excluded from the loss.
 - **Update.** After every 20 pseudo-labelled frames, the backbone and neck of the student are trained on the new batch and on exemplars recalled from AdaER memory. The loss combines an ignore-masked detection loss, whose weight decays from 1 to 0, with distillation towards the frozen source detector applied to the restored frame. A rollback guard and an exponential moving average (EMA) of the weights protect the deployed model.
