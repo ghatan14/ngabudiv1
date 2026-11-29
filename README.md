@@ -95,7 +95,7 @@ The values of WOG-YOLO, SNCE-YOLO, and DCW-YOLO in Table 3 are taken from their 
 
 ## License
 
-The code is released under the GNU Affero General Public License v3.0, because it builds on Ultralytics (AGPL-3.0). The checkpoints were trained on KITTI and are released on Zenodo for non-commercial research under [[LISENSI_CHECKPOINT]].
+The code is released under the GNU Affero General Public License v3.0, because it builds on Ultralytics (AGPL-3.0). The checkpoints were trained on KITTI and are released on Zenodo for non-commercial research under CC BY-NC-SA 4.0.
 
 ## Citation
 
