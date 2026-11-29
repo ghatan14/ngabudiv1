@@ -1,0 +1,28 @@
+# KITTI is not redistributed
+data/kitti/
+data/kitti_yolo/
+data/kitti_base_subset/
+data/frames/
+*.zip
+
+# Model weights are released on Zenodo (see checkpoints/)
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments and local settings
+.venv/
+venv/
+.env
+
+# Logs and media
+*.log
+*.mp4
+*.avi

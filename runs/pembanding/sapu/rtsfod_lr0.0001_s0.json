@@ -1,0 +1,162 @@
+{
+  "pembanding_version": "1.0.0",
+  "ngabudi_version": "2.9.8",
+  "metode": "rtsfod",
+  "label": "RT-SFOD (online, YOLO26)",
+  "rujukan": "Sairam et al., ECCV 2026",
+  "yang_diperbarui": "seluruh bobot (AdaBN warm-start + DHF + MARD)",
+  "seed": 0,
+  "lr": 0.0001,
+  "weights": "runs/base/yolo26s_kitti.pt",
+  "protokol": {
+    "shift": 0.4,
+    "batch": 8,
+    "imgsz": 640,
+    "n_stream": 5985,
+    "n_eval": 1496,
+    "dropped_bocor": 1496,
+    "checkpoints": 1,
+    "eval_split": "training",
+    "val_list": null,
+    "max_eval": 0,
+    "max_frames": 0,
+    "n_retensi": 400,
+    "evaluasi": "experiments.deploy_sim.evaluate_fixed (EMA twin)"
+  },
+  "rows": [
+    {
+      "label": "setelah 5985 gambar",
+      "frames": 5985,
+      "updates": 749,
+      "steps": 749,
+      "precision": 0.832,
+      "recall": 0.7467,
+      "f1": 0.7836,
+      "mAP": 0.8073,
+      "mAP_50_95": 0.5501,
+      "per_class": {
+        "Car": 0.9289,
+        "Van": 0.9029,
+        "Truck": 0.9579,
+        "Pedestrian": 0.6597,
+        "Person_sitting": 0.649,
+        "Cyclist": 0.7275,
+        "Tram": 0.8929,
+        "Misc": 0.7396
+      },
+      "per_class_full": {
+        "Car": {
+          "ap": 0.9289,
+          "n_gt": 5798,
+          "n_pred": 25404,
+          "precision": 0.9175,
+          "recall": 0.8382,
+          "f1": 0.8761,
+          "conf": 0.5003
+        },
+        "Van": {
+          "ap": 0.9029,
+          "n_gt": 587,
+          "n_pred": 3131,
+          "precision": 0.8695,
+          "recall": 0.8399,
+          "f1": 0.8544,
+          "conf": 0.451
+        },
+        "Truck": {
+          "ap": 0.9579,
+          "n_gt": 219,
+          "n_pred": 1498,
+          "precision": 0.9387,
+          "recall": 0.9087,
+          "f1": 0.9234,
+          "conf": 0.5754
+        },
+        "Pedestrian": {
+          "ap": 0.6597,
+          "n_gt": 831,
+          "n_pred": 4490,
+          "precision": 0.8095,
+          "recall": 0.5933,
+          "f1": 0.6847,
+          "conf": 0.2201
+        },
+        "Person_sitting": {
+          "ap": 0.649,
+          "n_gt": 53,
+          "n_pred": 353,
+          "precision": 0.6034,
+          "recall": 0.6604,
+          "f1": 0.6306,
+          "conf": 0.0661
+        },
+        "Cyclist": {
+          "ap": 0.7275,
+          "n_gt": 313,
+          "n_pred": 2154,
+          "precision": 0.8509,
+          "recall": 0.6198,
+          "f1": 0.7172,
+          "conf": 0.2547
+        },
+        "Tram": {
+          "ap": 0.8929,
+          "n_gt": 109,
+          "n_pred": 831,
+          "precision": 0.8611,
+          "recall": 0.8532,
+          "f1": 0.8571,
+          "conf": 0.3977
+        },
+        "Misc": {
+          "ap": 0.7396,
+          "n_gt": 194,
+          "n_pred": 1307,
+          "precision": 0.805,
+          "recall": 0.6598,
+          "f1": 0.7252,
+          "conf": 0.1694
+        }
+      }
+    }
+  ],
+  "final": {
+    "label": "setelah 5985 gambar",
+    "frames": 5985,
+    "updates": 749,
+    "steps": 749,
+    "precision": 0.832,
+    "recall": 0.7467,
+    "mAP": 0.8073,
+    "mAP_50_95": 0.5501
+  },
+  "retensi_bersih": {
+    "precision": 0.8924,
+    "recall": 0.8243,
+    "mAP": 0.8844,
+    "mAP_50_95": 0.6308
+  },
+  "biaya": {
+    "detik_adaptasi": 87.12,
+    "n_forward": 6049,
+    "n_backward": 749,
+    "n_forward_teacher": 5985,
+    "n_skip": 0,
+    "langkah": 749,
+    "update": 749
+  },
+  "info": {
+    "mode": "ema",
+    "ema": 0.99,
+    "conf": 0.5,
+    "restorasi_teacher": false,
+    "stochastic_restore": 0.0,
+    "dhf": true,
+    "mard": 0.05,
+    "adabn_warm": 64,
+    "label_semu_total": 27882,
+    "label_dari_o2m": 1032,
+    "label_per_frame": 4.659
+  },
+  "detik_total": 313.4
+}

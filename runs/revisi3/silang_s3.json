@@ -1,0 +1,1010 @@
+{
+  "base": "runs/base/yolo26s_kitti.pt",
+  "adapted": "runs/pembanding/ngabudi_s3_adapted.pt",
+  "shift": 0.4,
+  "n_eval": 400,
+  "rows": [
+    {
+      "variant": "none (clean)",
+      "base": {
+        "mAP": 0.9272,
+        "iou": 0.5,
+        "precision": 0.9488,
+        "recall": 0.868,
+        "f1": 0.9033,
+        "per_class": {
+          "Car": {
+            "ap": 0.9747,
+            "n_gt": 1492,
+            "n_pred": 5033,
+            "precision": 0.9447,
+            "recall": 0.9276,
+            "f1": 0.9361,
+            "conf": 0.4613
+          },
+          "Van": {
+            "ap": 0.9809,
+            "n_gt": 170,
+            "n_pred": 584,
+            "precision": 0.9643,
+            "recall": 0.9529,
+            "f1": 0.9586,
+            "conf": 0.3224
+          },
+          "Truck": {
+            "ap": 0.9804,
+            "n_gt": 51,
+            "n_pred": 71,
+            "precision": 1.0,
+            "recall": 0.9804,
+            "f1": 0.9901,
+            "conf": 0.5274
+          },
+          "Pedestrian": {
+            "ap": 0.8383,
+            "n_gt": 236,
+            "n_pred": 2199,
+            "precision": 0.8599,
+            "recall": 0.7542,
+            "f1": 0.8036,
+            "conf": 0.3114
+          },
+          "Person_sitting": {
+            "ap": 0.8228,
+            "n_gt": 12,
+            "n_pred": 122,
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "conf": 0.4691
+          },
+          "Cyclist": {
+            "ap": 0.9041,
+            "n_gt": 82,
+            "n_pred": 608,
+            "precision": 0.92,
+            "recall": 0.8415,
+            "f1": 0.879,
+            "conf": 0.4155
+          },
+          "Tram": {
+            "ap": 0.9677,
+            "n_gt": 32,
+            "n_pred": 110,
+            "precision": 0.9375,
+            "recall": 0.9375,
+            "f1": 0.9375,
+            "conf": 0.6394
+          },
+          "Misc": {
+            "ap": 0.9483,
+            "n_gt": 60,
+            "n_pred": 299,
+            "precision": 0.9636,
+            "recall": 0.8833,
+            "f1": 0.9217,
+            "conf": 0.3489
+          }
+        },
+        "mAP_50_95": 0.7131
+      },
+      "adapted": {
+        "mAP": 0.8673,
+        "iou": 0.5,
+        "precision": 0.8881,
+        "recall": 0.8079,
+        "f1": 0.8413,
+        "per_class": {
+          "Car": {
+            "ap": 0.9613,
+            "n_gt": 1492,
+            "n_pred": 6011,
+            "precision": 0.9343,
+            "recall": 0.8954,
+            "f1": 0.9144,
+            "conf": 0.3998
+          },
+          "Van": {
+            "ap": 0.8936,
+            "n_gt": 170,
+            "n_pred": 1230,
+            "precision": 0.8363,
+            "recall": 0.8412,
+            "f1": 0.8387,
+            "conf": 0.367
+          },
+          "Truck": {
+            "ap": 0.956,
+            "n_gt": 51,
+            "n_pred": 380,
+            "precision": 0.9792,
+            "recall": 0.9216,
+            "f1": 0.9495,
+            "conf": 0.5907
+          },
+          "Pedestrian": {
+            "ap": 0.7647,
+            "n_gt": 236,
+            "n_pred": 1871,
+            "precision": 0.8394,
+            "recall": 0.6864,
+            "f1": 0.7552,
+            "conf": 0.1706
+          },
+          "Person_sitting": {
+            "ap": 0.8084,
+            "n_gt": 12,
+            "n_pred": 106,
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "conf": 0.1184
+          },
+          "Cyclist": {
+            "ap": 0.8392,
+            "n_gt": 82,
+            "n_pred": 562,
+            "precision": 0.8971,
+            "recall": 0.7439,
+            "f1": 0.8133,
+            "conf": 0.2142
+          },
+          "Tram": {
+            "ap": 0.8436,
+            "n_gt": 32,
+            "n_pred": 85,
+            "precision": 0.7568,
+            "recall": 0.875,
+            "f1": 0.8116,
+            "conf": 0.014
+          },
+          "Misc": {
+            "ap": 0.8719,
+            "n_gt": 60,
+            "n_pred": 227,
+            "precision": 0.8621,
+            "recall": 0.8333,
+            "f1": 0.8475,
+            "conf": 0.0664
+          }
+        },
+        "mAP_50_95": 0.595
+      }
+    },
+    {
+      "variant": "gamma \u03b3=1.64",
+      "base": {
+        "mAP": 0.9063,
+        "iou": 0.5,
+        "precision": 0.9137,
+        "recall": 0.8369,
+        "f1": 0.8718,
+        "per_class": {
+          "Car": {
+            "ap": 0.9628,
+            "n_gt": 1492,
+            "n_pred": 5122,
+            "precision": 0.9338,
+            "recall": 0.9082,
+            "f1": 0.9208,
+            "conf": 0.3712
+          },
+          "Van": {
+            "ap": 0.9566,
+            "n_gt": 170,
+            "n_pred": 727,
+            "precision": 0.9515,
+            "recall": 0.9235,
+            "f1": 0.9373,
+            "conf": 0.3224
+          },
+          "Truck": {
+            "ap": 0.9789,
+            "n_gt": 51,
+            "n_pred": 86,
+            "precision": 0.98,
+            "recall": 0.9608,
+            "f1": 0.9703,
+            "conf": 0.3116
+          },
+          "Pedestrian": {
+            "ap": 0.8229,
+            "n_gt": 236,
+            "n_pred": 2208,
+            "precision": 0.8145,
+            "recall": 0.7627,
+            "f1": 0.7877,
+            "conf": 0.17
+          },
+          "Person_sitting": {
+            "ap": 0.8082,
+            "n_gt": 12,
+            "n_pred": 108,
+            "precision": 0.8889,
+            "recall": 0.6667,
+            "f1": 0.7619,
+            "conf": 0.424
+          },
+          "Cyclist": {
+            "ap": 0.8316,
+            "n_gt": 82,
+            "n_pred": 403,
+            "precision": 0.9091,
+            "recall": 0.7317,
+            "f1": 0.8108,
+            "conf": 0.2578
+          },
+          "Tram": {
+            "ap": 0.9482,
+            "n_gt": 32,
+            "n_pred": 126,
+            "precision": 0.9032,
+            "recall": 0.875,
+            "f1": 0.8889,
+            "conf": 0.5648
+          },
+          "Misc": {
+            "ap": 0.9414,
+            "n_gt": 60,
+            "n_pred": 412,
+            "precision": 0.9286,
+            "recall": 0.8667,
+            "f1": 0.8966,
+            "conf": 0.2669
+          }
+        },
+        "mAP_50_95": 0.674
+      },
+      "adapted": {
+        "mAP": 0.8732,
+        "iou": 0.5,
+        "precision": 0.8642,
+        "recall": 0.8356,
+        "f1": 0.8457,
+        "per_class": {
+          "Car": {
+            "ap": 0.9616,
+            "n_gt": 1492,
+            "n_pred": 7548,
+            "precision": 0.9346,
+            "recall": 0.9001,
+            "f1": 0.917,
+            "conf": 0.4389
+          },
+          "Van": {
+            "ap": 0.9217,
+            "n_gt": 170,
+            "n_pred": 1537,
+            "precision": 0.8605,
+            "recall": 0.8706,
+            "f1": 0.8655,
+            "conf": 0.4498
+          },
+          "Truck": {
+            "ap": 0.9742,
+            "n_gt": 51,
+            "n_pred": 437,
+            "precision": 0.9608,
+            "recall": 0.9608,
+            "f1": 0.9608,
+            "conf": 0.5554
+          },
+          "Pedestrian": {
+            "ap": 0.7842,
+            "n_gt": 236,
+            "n_pred": 2343,
+            "precision": 0.8663,
+            "recall": 0.6864,
+            "f1": 0.766,
+            "conf": 0.2037
+          },
+          "Person_sitting": {
+            "ap": 0.7597,
+            "n_gt": 12,
+            "n_pred": 150,
+            "precision": 0.625,
+            "recall": 0.8333,
+            "f1": 0.7143,
+            "conf": 0.0599
+          },
+          "Cyclist": {
+            "ap": 0.8482,
+            "n_gt": 82,
+            "n_pred": 665,
+            "precision": 0.8611,
+            "recall": 0.7561,
+            "f1": 0.8052,
+            "conf": 0.2349
+          },
+          "Tram": {
+            "ap": 0.8285,
+            "n_gt": 32,
+            "n_pred": 97,
+            "precision": 0.8438,
+            "recall": 0.8438,
+            "f1": 0.8438,
+            "conf": 0.0943
+          },
+          "Misc": {
+            "ap": 0.9072,
+            "n_gt": 60,
+            "n_pred": 365,
+            "precision": 0.9615,
+            "recall": 0.8333,
+            "f1": 0.8929,
+            "conf": 0.2513
+          }
+        },
+        "mAP_50_95": 0.6093
+      }
+    },
+    {
+      "variant": "contrast \u03b1=0.88",
+      "base": {
+        "mAP": 0.9265,
+        "iou": 0.5,
+        "precision": 0.928,
+        "recall": 0.8794,
+        "f1": 0.9023,
+        "per_class": {
+          "Car": {
+            "ap": 0.9749,
+            "n_gt": 1492,
+            "n_pred": 5006,
+            "precision": 0.9409,
+            "recall": 0.929,
+            "f1": 0.9349,
+            "conf": 0.4175
+          },
+          "Van": {
+            "ap": 0.9808,
+            "n_gt": 170,
+            "n_pred": 581,
+            "precision": 0.9583,
+            "recall": 0.9471,
+            "f1": 0.9527,
+            "conf": 0.338
+          },
+          "Truck": {
+            "ap": 0.9804,
+            "n_gt": 51,
+            "n_pred": 73,
+            "precision": 1.0,
+            "recall": 0.9804,
+            "f1": 0.9901,
+            "conf": 0.4845
+          },
+          "Pedestrian": {
+            "ap": 0.8305,
+            "n_gt": 236,
+            "n_pred": 2193,
+            "precision": 0.8436,
+            "recall": 0.7542,
+            "f1": 0.7964,
+            "conf": 0.2967
+          },
+          "Person_sitting": {
+            "ap": 0.824,
+            "n_gt": 12,
+            "n_pred": 122,
+            "precision": 0.9,
+            "recall": 0.75,
+            "f1": 0.8182,
+            "conf": 0.4197
+          },
+          "Cyclist": {
+            "ap": 0.9073,
+            "n_gt": 82,
+            "n_pred": 615,
+            "precision": 0.8974,
+            "recall": 0.8537,
+            "f1": 0.875,
+            "conf": 0.3577
+          },
+          "Tram": {
+            "ap": 0.9677,
+            "n_gt": 32,
+            "n_pred": 113,
+            "precision": 0.9375,
+            "recall": 0.9375,
+            "f1": 0.9375,
+            "conf": 0.6056
+          },
+          "Misc": {
+            "ap": 0.9461,
+            "n_gt": 60,
+            "n_pred": 299,
+            "precision": 0.9464,
+            "recall": 0.8833,
+            "f1": 0.9138,
+            "conf": 0.3063
+          }
+        },
+        "mAP_50_95": 0.7136
+      },
+      "adapted": {
+        "mAP": 0.8696,
+        "iou": 0.5,
+        "precision": 0.8975,
+        "recall": 0.8023,
+        "f1": 0.8451,
+        "per_class": {
+          "Car": {
+            "ap": 0.9619,
+            "n_gt": 1492,
+            "n_pred": 6079,
+            "precision": 0.9332,
+            "recall": 0.8995,
+            "f1": 0.916,
+            "conf": 0.3836
+          },
+          "Van": {
+            "ap": 0.8965,
+            "n_gt": 170,
+            "n_pred": 1250,
+            "precision": 0.8434,
+            "recall": 0.8235,
+            "f1": 0.8333,
+            "conf": 0.4234
+          },
+          "Truck": {
+            "ap": 0.964,
+            "n_gt": 51,
+            "n_pred": 387,
+            "precision": 0.9792,
+            "recall": 0.9216,
+            "f1": 0.9495,
+            "conf": 0.6535
+          },
+          "Pedestrian": {
+            "ap": 0.7569,
+            "n_gt": 236,
+            "n_pred": 1915,
+            "precision": 0.8223,
+            "recall": 0.6864,
+            "f1": 0.7483,
+            "conf": 0.1603
+          },
+          "Person_sitting": {
+            "ap": 0.8025,
+            "n_gt": 12,
+            "n_pred": 112,
+            "precision": 0.9,
+            "recall": 0.75,
+            "f1": 0.8182,
+            "conf": 0.0744
+          },
+          "Cyclist": {
+            "ap": 0.8347,
+            "n_gt": 82,
+            "n_pred": 571,
+            "precision": 0.8841,
+            "recall": 0.7439,
+            "f1": 0.8079,
+            "conf": 0.2245
+          },
+          "Tram": {
+            "ap": 0.8619,
+            "n_gt": 32,
+            "n_pred": 86,
+            "precision": 0.8182,
+            "recall": 0.8438,
+            "f1": 0.8308,
+            "conf": 0.0874
+          },
+          "Misc": {
+            "ap": 0.8781,
+            "n_gt": 60,
+            "n_pred": 231,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571,
+            "conf": 0.2099
+          }
+        },
+        "mAP_50_95": 0.5992
+      }
+    },
+    {
+      "variant": "brightness \u03b2=-14",
+      "base": {
+        "mAP": 0.926,
+        "iou": 0.5,
+        "precision": 0.9346,
+        "recall": 0.873,
+        "f1": 0.902,
+        "per_class": {
+          "Car": {
+            "ap": 0.9729,
+            "n_gt": 1492,
+            "n_pred": 5407,
+            "precision": 0.9296,
+            "recall": 0.9383,
+            "f1": 0.934,
+            "conf": 0.3859
+          },
+          "Van": {
+            "ap": 0.9803,
+            "n_gt": 170,
+            "n_pred": 693,
+            "precision": 0.9812,
+            "recall": 0.9235,
+            "f1": 0.9515,
+            "conf": 0.4614
+          },
+          "Truck": {
+            "ap": 0.9804,
+            "n_gt": 51,
+            "n_pred": 86,
+            "precision": 1.0,
+            "recall": 0.9804,
+            "f1": 0.9901,
+            "conf": 0.5445
+          },
+          "Pedestrian": {
+            "ap": 0.8232,
+            "n_gt": 236,
+            "n_pred": 2415,
+            "precision": 0.8495,
+            "recall": 0.7415,
+            "f1": 0.7919,
+            "conf": 0.3232
+          },
+          "Person_sitting": {
+            "ap": 0.8352,
+            "n_gt": 12,
+            "n_pred": 141,
+            "precision": 0.9,
+            "recall": 0.75,
+            "f1": 0.8182,
+            "conf": 0.4034
+          },
+          "Cyclist": {
+            "ap": 0.9099,
+            "n_gt": 82,
+            "n_pred": 575,
+            "precision": 0.9189,
+            "recall": 0.8293,
+            "f1": 0.8718,
+            "conf": 0.4628
+          },
+          "Tram": {
+            "ap": 0.9679,
+            "n_gt": 32,
+            "n_pred": 104,
+            "precision": 0.9677,
+            "recall": 0.9375,
+            "f1": 0.9524,
+            "conf": 0.6217
+          },
+          "Misc": {
+            "ap": 0.938,
+            "n_gt": 60,
+            "n_pred": 371,
+            "precision": 0.9298,
+            "recall": 0.8833,
+            "f1": 0.906,
+            "conf": 0.2909
+          }
+        },
+        "mAP_50_95": 0.7092
+      },
+      "adapted": {
+        "mAP": 0.8607,
+        "iou": 0.5,
+        "precision": 0.845,
+        "recall": 0.8177,
+        "f1": 0.8267,
+        "per_class": {
+          "Car": {
+            "ap": 0.9582,
+            "n_gt": 1492,
+            "n_pred": 7166,
+            "precision": 0.9321,
+            "recall": 0.8921,
+            "f1": 0.9116,
+            "conf": 0.4547
+          },
+          "Van": {
+            "ap": 0.9132,
+            "n_gt": 170,
+            "n_pred": 1481,
+            "precision": 0.8813,
+            "recall": 0.8294,
+            "f1": 0.8545,
+            "conf": 0.5087
+          },
+          "Truck": {
+            "ap": 0.9633,
+            "n_gt": 51,
+            "n_pred": 454,
+            "precision": 0.9592,
+            "recall": 0.9216,
+            "f1": 0.94,
+            "conf": 0.5479
+          },
+          "Pedestrian": {
+            "ap": 0.7745,
+            "n_gt": 236,
+            "n_pred": 2471,
+            "precision": 0.8333,
+            "recall": 0.6992,
+            "f1": 0.7604,
+            "conf": 0.2317
+          },
+          "Person_sitting": {
+            "ap": 0.7808,
+            "n_gt": 12,
+            "n_pred": 158,
+            "precision": 0.6667,
+            "recall": 0.8333,
+            "f1": 0.7407,
+            "conf": 0.0583
+          },
+          "Cyclist": {
+            "ap": 0.8279,
+            "n_gt": 82,
+            "n_pred": 657,
+            "precision": 0.8657,
+            "recall": 0.7073,
+            "f1": 0.7785,
+            "conf": 0.3062
+          },
+          "Tram": {
+            "ap": 0.8123,
+            "n_gt": 32,
+            "n_pred": 87,
+            "precision": 0.7179,
+            "recall": 0.875,
+            "f1": 0.7887,
+            "conf": 0.0164
+          },
+          "Misc": {
+            "ap": 0.8557,
+            "n_gt": 60,
+            "n_pred": 308,
+            "precision": 0.9038,
+            "recall": 0.7833,
+            "f1": 0.8393,
+            "conf": 0.2714
+          }
+        },
+        "mAP_50_95": 0.5973
+      }
+    },
+    {
+      "variant": "noise \u03c3=4.8",
+      "base": {
+        "mAP": 0.9052,
+        "iou": 0.5,
+        "precision": 0.9458,
+        "recall": 0.8416,
+        "f1": 0.8848,
+        "per_class": {
+          "Car": {
+            "ap": 0.9725,
+            "n_gt": 1492,
+            "n_pred": 5006,
+            "precision": 0.936,
+            "recall": 0.931,
+            "f1": 0.9335,
+            "conf": 0.4045
+          },
+          "Van": {
+            "ap": 0.9715,
+            "n_gt": 170,
+            "n_pred": 595,
+            "precision": 0.9357,
+            "recall": 0.9412,
+            "f1": 0.9384,
+            "conf": 0.2983
+          },
+          "Truck": {
+            "ap": 0.9804,
+            "n_gt": 51,
+            "n_pred": 74,
+            "precision": 1.0,
+            "recall": 0.9804,
+            "f1": 0.9901,
+            "conf": 0.5006
+          },
+          "Pedestrian": {
+            "ap": 0.8045,
+            "n_gt": 236,
+            "n_pred": 1985,
+            "precision": 0.8848,
+            "recall": 0.7161,
+            "f1": 0.7916,
+            "conf": 0.3387
+          },
+          "Person_sitting": {
+            "ap": 0.7686,
+            "n_gt": 12,
+            "n_pred": 100,
+            "precision": 1.0,
+            "recall": 0.5833,
+            "f1": 0.7368,
+            "conf": 0.4228
+          },
+          "Cyclist": {
+            "ap": 0.8805,
+            "n_gt": 82,
+            "n_pred": 587,
+            "precision": 0.8625,
+            "recall": 0.8415,
+            "f1": 0.8519,
+            "conf": 0.2828
+          },
+          "Tram": {
+            "ap": 0.9337,
+            "n_gt": 32,
+            "n_pred": 100,
+            "precision": 0.9667,
+            "recall": 0.9062,
+            "f1": 0.9355,
+            "conf": 0.6789
+          },
+          "Misc": {
+            "ap": 0.9295,
+            "n_gt": 60,
+            "n_pred": 292,
+            "precision": 0.9804,
+            "recall": 0.8333,
+            "f1": 0.9009,
+            "conf": 0.4825
+          }
+        },
+        "mAP_50_95": 0.6938
+      },
+      "adapted": {
+        "mAP": 0.7799,
+        "iou": 0.5,
+        "precision": 0.8446,
+        "recall": 0.7223,
+        "f1": 0.7717,
+        "per_class": {
+          "Car": {
+            "ap": 0.9431,
+            "n_gt": 1492,
+            "n_pred": 5865,
+            "precision": 0.9148,
+            "recall": 0.8713,
+            "f1": 0.8926,
+            "conf": 0.2992
+          },
+          "Van": {
+            "ap": 0.8356,
+            "n_gt": 170,
+            "n_pred": 1157,
+            "precision": 0.8077,
+            "recall": 0.7412,
+            "f1": 0.773,
+            "conf": 0.3793
+          },
+          "Truck": {
+            "ap": 0.8989,
+            "n_gt": 51,
+            "n_pred": 383,
+            "precision": 0.9556,
+            "recall": 0.8431,
+            "f1": 0.8958,
+            "conf": 0.536
+          },
+          "Pedestrian": {
+            "ap": 0.6869,
+            "n_gt": 236,
+            "n_pred": 1627,
+            "precision": 0.8256,
+            "recall": 0.6017,
+            "f1": 0.6961,
+            "conf": 0.1436
+          },
+          "Person_sitting": {
+            "ap": 0.6482,
+            "n_gt": 12,
+            "n_pred": 100,
+            "precision": 0.5625,
+            "recall": 0.75,
+            "f1": 0.6429,
+            "conf": 0.029
+          },
+          "Cyclist": {
+            "ap": 0.7717,
+            "n_gt": 82,
+            "n_pred": 472,
+            "precision": 0.9464,
+            "recall": 0.6463,
+            "f1": 0.7681,
+            "conf": 0.406
+          },
+          "Tram": {
+            "ap": 0.6686,
+            "n_gt": 32,
+            "n_pred": 70,
+            "precision": 0.8696,
+            "recall": 0.625,
+            "f1": 0.7273,
+            "conf": 0.2312
+          },
+          "Misc": {
+            "ap": 0.7865,
+            "n_gt": 60,
+            "n_pred": 219,
+            "precision": 0.875,
+            "recall": 0.7,
+            "f1": 0.7778,
+            "conf": 0.0599
+          }
+        },
+        "mAP_50_95": 0.5307
+      }
+    },
+    {
+      "variant": "combined (shift=0.4)",
+      "base": {
+        "mAP": 0.5979,
+        "iou": 0.5,
+        "precision": 0.8127,
+        "recall": 0.5428,
+        "f1": 0.6454,
+        "per_class": {
+          "Car": {
+            "ap": 0.8182,
+            "n_gt": 1492,
+            "n_pred": 4626,
+            "precision": 0.9213,
+            "recall": 0.7299,
+            "f1": 0.8145,
+            "conf": 0.2883
+          },
+          "Van": {
+            "ap": 0.7376,
+            "n_gt": 170,
+            "n_pred": 722,
+            "precision": 0.8626,
+            "recall": 0.6647,
+            "f1": 0.7508,
+            "conf": 0.2183
+          },
+          "Truck": {
+            "ap": 0.7916,
+            "n_gt": 51,
+            "n_pred": 121,
+            "precision": 1.0,
+            "recall": 0.6667,
+            "f1": 0.8,
+            "conf": 0.5026
+          },
+          "Pedestrian": {
+            "ap": 0.5956,
+            "n_gt": 236,
+            "n_pred": 1908,
+            "precision": 0.9023,
+            "recall": 0.5085,
+            "f1": 0.6504,
+            "conf": 0.3186
+          },
+          "Person_sitting": {
+            "ap": 0.4162,
+            "n_gt": 12,
+            "n_pred": 52,
+            "precision": 0.7143,
+            "recall": 0.4167,
+            "f1": 0.5263,
+            "conf": 0.0371
+          },
+          "Cyclist": {
+            "ap": 0.4846,
+            "n_gt": 82,
+            "n_pred": 250,
+            "precision": 0.7347,
+            "recall": 0.439,
+            "f1": 0.5496,
+            "conf": 0.0381
+          },
+          "Tram": {
+            "ap": 0.4375,
+            "n_gt": 32,
+            "n_pred": 119,
+            "precision": 0.5333,
+            "recall": 0.5,
+            "f1": 0.5161,
+            "conf": 0.0709
+          },
+          "Misc": {
+            "ap": 0.5023,
+            "n_gt": 60,
+            "n_pred": 302,
+            "precision": 0.8333,
+            "recall": 0.4167,
+            "f1": 0.5556,
+            "conf": 0.0646
+          }
+        },
+        "mAP_50_95": 0.3968
+      },
+      "adapted": {
+        "mAP": 0.6685,
+        "iou": 0.5,
+        "precision": 0.8281,
+        "recall": 0.6109,
+        "f1": 0.7005,
+        "per_class": {
+          "Car": {
+            "ap": 0.8882,
+            "n_gt": 1492,
+            "n_pred": 8382,
+            "precision": 0.9064,
+            "recall": 0.7916,
+            "f1": 0.8451,
+            "conf": 0.329
+          },
+          "Van": {
+            "ap": 0.7773,
+            "n_gt": 170,
+            "n_pred": 1550,
+            "precision": 0.8169,
+            "recall": 0.6824,
+            "f1": 0.7436,
+            "conf": 0.3876
+          },
+          "Truck": {
+            "ap": 0.8124,
+            "n_gt": 51,
+            "n_pred": 484,
+            "precision": 0.95,
+            "recall": 0.7451,
+            "f1": 0.8352,
+            "conf": 0.5567
+          },
+          "Pedestrian": {
+            "ap": 0.6049,
+            "n_gt": 236,
+            "n_pred": 1972,
+            "precision": 0.8759,
+            "recall": 0.5085,
+            "f1": 0.6434,
+            "conf": 0.2359
+          },
+          "Person_sitting": {
+            "ap": 0.5905,
+            "n_gt": 12,
+            "n_pred": 111,
+            "precision": 0.875,
+            "recall": 0.5833,
+            "f1": 0.7,
+            "conf": 0.0932
+          },
+          "Cyclist": {
+            "ap": 0.5461,
+            "n_gt": 82,
+            "n_pred": 543,
+            "precision": 0.75,
+            "recall": 0.5122,
+            "f1": 0.6087,
+            "conf": 0.0921
+          },
+          "Tram": {
+            "ap": 0.5015,
+            "n_gt": 32,
+            "n_pred": 73,
+            "precision": 0.7391,
+            "recall": 0.5312,
+            "f1": 0.6182,
+            "conf": 0.0151
+          },
+          "Misc": {
+            "ap": 0.6269,
+            "n_gt": 60,
+            "n_pred": 395,
+            "precision": 0.7111,
+            "recall": 0.5333,
+            "f1": 0.6095,
+            "conf": 0.0774
+          }
+        },
+        "mAP_50_95": 0.4339
+      }
+    }
+  ]
+}

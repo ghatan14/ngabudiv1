@@ -1,0 +1,204 @@
+{
+  "utama": "runs/deploy/utama.json",
+  "ref_mAP": 0.6506,
+  "hasil": {
+    "penuh": {
+      "desc": "NGABUDI (penuh)",
+      "flags": [],
+      "precision": 0.7939,
+      "recall": 0.5769,
+      "mAP": 0.6506,
+      "mAP_50_95": 0.413,
+      "updates": 281,
+      "steps": 844,
+      "baseline_mAP": 0.589,
+      "status": "dari run utama"
+    },
+    "no_cross_kd": {
+      "desc": "Tanpa penyelarasan lintas-domain",
+      "flags": [
+        "--no-cross-kd"
+      ],
+      "precision": 0.7599,
+      "recall": 0.5353,
+      "mAP": 0.5962,
+      "mAP_50_95": 0.3867,
+      "updates": 280,
+      "steps": 841,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "no_restore": {
+      "desc": "Tanpa restorasi fotometrik",
+      "flags": [
+        "--no-restore"
+      ],
+      "precision": 0.7458,
+      "recall": 0.5307,
+      "mAP": 0.5648,
+      "mAP_50_95": 0.3585,
+      "updates": 275,
+      "steps": 826,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "no_anchor": {
+      "desc": "Tanpa sumber jangkar",
+      "flags": [
+        "--no-anchor"
+      ],
+      "precision": 0.6665,
+      "recall": 0.5075,
+      "mAP": 0.5386,
+      "mAP_50_95": 0.3117,
+      "updates": 243,
+      "steps": 729,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "no_bn_adapt": {
+      "desc": "Tanpa adaptasi statistik BatchNorm",
+      "flags": [
+        "--no-bn-adapt"
+      ],
+      "precision": 0.7648,
+      "recall": 0.5957,
+      "mAP": 0.6548,
+      "mAP_50_95": 0.4203,
+      "updates": 280,
+      "steps": 841,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "no_replay": {
+      "desc": "Tanpa memori AdaER",
+      "flags": [
+        "--no-replay"
+      ],
+      "precision": 0.7894,
+      "recall": 0.6064,
+      "mAP": 0.6697,
+      "mAP_50_95": 0.4378,
+      "updates": 281,
+      "steps": 844,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "min_sources1": {
+      "desc": "Tanpa gerbang dua sumber",
+      "flags": [
+        "--min-sources",
+        "1"
+      ],
+      "precision": 0.7293,
+      "recall": 0.5895,
+      "mAP": 0.624,
+      "mAP_50_95": 0.3884,
+      "updates": 287,
+      "steps": 862,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "lr_const": {
+      "desc": "Tanpa penjadwalan laju belajar",
+      "flags": [
+        "--lr-schedule",
+        "const"
+      ],
+      "precision": 0.8205,
+      "recall": 0.6037,
+      "mAP": 0.6841,
+      "mAP_50_95": 0.4411,
+      "updates": 281,
+      "steps": 844,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "det_w_const": {
+      "desc": "Tanpa peluruhan bobot L_det",
+      "flags": [
+        "--det-weight-final",
+        "1.0"
+      ],
+      "precision": 0.7275,
+      "recall": 0.5614,
+      "mAP": 0.6091,
+      "mAP_50_95": 0.3872,
+      "updates": 280,
+      "steps": 841,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "scope_head": {
+      "desc": "Lingkup adaptasi head (bukan backbone)",
+      "flags": [
+        "--adapt-scope",
+        "head"
+      ],
+      "precision": 0.7769,
+      "recall": 0.5596,
+      "mAP": 0.6204,
+      "mAP_50_95": 0.4007,
+      "updates": 280,
+      "steps": 841,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "no_kd": {
+      "desc": "Tanpa distilasi",
+      "flags": [
+        "--no-kd"
+      ],
+      "precision": 0.7145,
+      "recall": 0.5677,
+      "mAP": 0.5779,
+      "mAP_50_95": 0.3537,
+      "updates": 281,
+      "steps": 844,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "no_guard": {
+      "desc": "Tanpa rollback guard",
+      "flags": [
+        "--no-guard"
+      ],
+      "precision": 0.7605,
+      "recall": 0.5925,
+      "mAP": 0.6501,
+      "mAP_50_95": 0.4172,
+      "updates": 281,
+      "steps": 844,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "no_ccmr": {
+      "desc": "Tanpa seleksi C-CMR",
+      "flags": [
+        "--no-ccmr"
+      ],
+      "precision": 0.7693,
+      "recall": 0.5972,
+      "mAP": 0.6585,
+      "mAP_50_95": 0.4264,
+      "updates": 281,
+      "steps": 844,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    },
+    "kontrol": {
+      "desc": "KONTROL: pembaruan student dimatikan",
+      "flags": [
+        "--no-adapt"
+      ],
+      "precision": 0.7525,
+      "recall": 0.5552,
+      "mAP": 0.589,
+      "mAP_50_95": 0.3946,
+      "updates": 0,
+      "steps": 0,
+      "baseline_mAP": 0.589,
+      "status": "ok"
+    }
+  }
+}

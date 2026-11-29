@@ -1,0 +1,54 @@
+{
+  "version": "2.9.8",
+  "platform": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.9.0+cu130",
+    "cuda": "13.0",
+    "vram_total_gb": 23.5
+  },
+  "protokol": {
+    "frames": 300,
+    "warmup": 30,
+    "imgsz": 640,
+    "batch": 1,
+    "shift": 0.0,
+    "sumber": "data/kitti/training/image_2",
+    "io_dikecualikan": true,
+    "sinkronisasi_cuda": true,
+    "topologi": "deployment (terfusi)"
+  },
+  "persepsi": {
+    "dasar": {
+      "n": 300,
+      "mean": 5.348,
+      "sd": 0.056,
+      "min": 5.23,
+      "p50": 5.338,
+      "p95": 5.453,
+      "p99": 5.512,
+      "max": 5.603,
+      "fps_mean": 187.0,
+      "fps_p99": 181.4,
+      "puncak_vram_MB": 149.7,
+      "weights": "runs/base/yolo26s_kitti.pt",
+      "terfusi": true,
+      "batchnorm_sebelum": 114,
+      "batchnorm_sesudah": 0
+    }
+  },
+  "model": {
+    "dasar": {
+      "imgsz": 640,
+      "params_M": 9.47,
+      "presisi": "float32",
+      "gflops": 20.5
+    }
+  },
+  "pembelajaran": {
+    "sumber": null,
+    "ms_teacher_per_frame": null,
+    "ms_update_per_trigger": null,
+    "n_updates": null,
+    "n_frames": null
+  }
+}

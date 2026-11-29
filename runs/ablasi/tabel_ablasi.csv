@@ -1,0 +1,15 @@
+nama,konfigurasi,perintah,precision,recall,mAP50,mAP50_95,delta_mAP50,update,langkah,status
+penuh,NGABUDI (penuh),—,0.7939,0.5769,0.6506,0.413,,281,844,dari run utama
+no_cross_kd,Tanpa penyelarasan lintas-domain,--no-cross-kd,0.7599,0.5353,0.5962,0.3867,-0.0544,280,841,ok
+no_restore,Tanpa restorasi fotometrik,--no-restore,0.7458,0.5307,0.5648,0.3585,-0.0858,275,826,ok
+no_anchor,Tanpa sumber jangkar,--no-anchor,0.6665,0.5075,0.5386,0.3117,-0.112,243,729,ok
+no_bn_adapt,Tanpa adaptasi statistik BatchNorm,--no-bn-adapt,0.7648,0.5957,0.6548,0.4203,0.0042,280,841,ok
+no_replay,Tanpa memori AdaER,--no-replay,0.7894,0.6064,0.6697,0.4378,0.0191,281,844,ok
+min_sources1,Tanpa gerbang dua sumber,--min-sources 1,0.7293,0.5895,0.624,0.3884,-0.0266,287,862,ok
+lr_const,Tanpa penjadwalan laju belajar,--lr-schedule const,0.8205,0.6037,0.6841,0.4411,0.0335,281,844,ok
+det_w_const,Tanpa peluruhan bobot L_det,--det-weight-final 1.0,0.7275,0.5614,0.6091,0.3872,-0.0415,280,841,ok
+scope_head,Lingkup adaptasi head (bukan backbone),--adapt-scope head,0.7769,0.5596,0.6204,0.4007,-0.0302,280,841,ok
+no_kd,Tanpa distilasi,--no-kd,0.7145,0.5677,0.5779,0.3537,-0.0727,281,844,ok
+no_guard,Tanpa rollback guard,--no-guard,0.7605,0.5925,0.6501,0.4172,-0.0005,281,844,ok
+no_ccmr,Tanpa seleksi C-CMR,--no-ccmr,0.7693,0.5972,0.6585,0.4264,0.0079,281,844,ok
+kontrol,KONTROL: pembaruan student dimatikan,--no-adapt,0.7525,0.5552,0.589,0.3946,-0.0616,0,0,ok

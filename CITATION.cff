@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "NGABUDI: Neural Guided Adaptive Bootstrapped Unsupervised Driving Intelligence"
+type: software
+version: "1.0.0"
+date-released: "2026-11-29"
+license: AGPL-3.0-only
+repository-code: "[[GITHUB_URL]]"
+authors:
+  - family-names: "Aradea"
+    affiliation: "Department of Informatics, Faculty of Engineering, University of Siliwangi, Indonesia"
+    email: "aradea@unsil.ac.id"
+  - family-names: "Rianto"
+    affiliation: "Department of Informatics, Faculty of Engineering, University of Siliwangi, Indonesia"
+  - given-names: "Zeni Muhamad"
+    family-names: "Noer"
+    affiliation: "Department of Informatics Management, STMIK DCI, Tasikmalaya, Indonesia"
+  - given-names: "Ghatan Fauzi"
+    family-names: "Nugraha"
+    affiliation: "Directorate of Human Resource, Jakarta State University, Jakarta, Indonesia"
+  - given-names: "Pandu"
+    family-names: "Pangestu"
+    affiliation: "Department of Informatics, Faculty of Engineering, University of Siliwangi, Indonesia"
+keywords:
+  - continual learning
+  - test-time adaptation
+  - object detection
+  - autonomous driving
+  - KITTI
